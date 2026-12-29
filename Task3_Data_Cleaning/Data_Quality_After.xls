@@ -1,0 +1,9 @@
+column,dtype,missing,numeric_parse_errors,nonpositive_numeric
+Transaction ID,string,0,0,0
+Item,string,0,0,0
+Quantity,Float64,0,0,0
+Price Per Unit,Float64,0,0,0
+Total Spent,Float64,0,0,0
+Payment Method,string,0,0,0
+Location,string,0,0,0
+Transaction Date,datetime64[ns],460,0,0

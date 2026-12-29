@@ -1,0 +1,4 @@
+column,lower,upper,outliers,decision
+Quantity,-1.0,7.0,0,retain for review
+Price Per Unit,-1.0,7.0,0,retain for review
+Total Spent,-8.0,24.0,268,retain for review
