@@ -114,8 +114,7 @@ OIBSIP/
 └── Task1_Retail_Sales_EDA/
     ├── Retail_Sales_EDA.ipynb
     ├── README.md
-    └── dataset/
-        └── retail_sales.csv
+    └── retail_sales_dataset.csv
 ```
 
 ## How to Run
