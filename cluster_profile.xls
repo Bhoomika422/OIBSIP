@@ -1,0 +1,5 @@
+Cluster,Customers,Avg_Recency,Avg_Frequency,Avg_Monetary,Median_Recency,Median_Frequency,Median_Monetary,Customer_Percent,Suggested_Segment
+0,713,12.17,13.75,8088.02,8.0,10.0,3722.82,16.44,High-value active customers
+1,1622,181.51,1.32,341.0,174.5,1.0,296.09,37.39,Low-engagement customers
+2,837,17.7,2.19,557.32,17.0,2.0,480.31,19.29,Low-engagement customers
+3,1166,71.64,4.08,1801.78,57.0,4.0,1345.2,26.88,High-value at-risk customers
